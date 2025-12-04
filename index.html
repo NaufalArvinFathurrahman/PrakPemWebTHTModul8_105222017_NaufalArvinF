@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Arvin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="glass-card profile-grid">
+            <section class="profile-photo-container">
+                <img src="images/pp.png" alt="Profile Photo" class="profile-photo">
+            </section>
+            <section class="info-column">
+                <h2 class="section-title">Personal Profile</h2>
+                <ul>
+                    <li class="info-item">
+                        <strong class="info-label">Name</strong>
+                        <span class="info-value">Naufal Arvin Fathurrahman</span>
+                    </li>
+                    <li class="info-item">
+                        <strong class="info-label">Place, Date of Birth</strong>
+                        <span class="info-value">Tulunggagung, 12 March 2004</span>
+                    </li>
+                    <li class="info-item">
+                        <strong class="info-label">Age</strong>
+                        <span class="info-value">21</span>
+                    </li>
+                </ul>
+            </section>
+            <section class="info-column">
+                <h2 class="section-title">Career & Education</h2>
+                <ul>
+                    <li class="info-item">
+                        <strong class="info-label">Education Level</strong>
+                        <span class="info-value">University Student, 2022-Present</span>
+                    </li>
+                    <li class="info-item">
+                        <strong class="info-label">Institution</strong>
+                        <span class="info-value">Universitas Pertamina</span>
+                    </li>
+                    <li class="info-item">
+                        <strong class="info-label">ID</strong>
+                        <span class="info-value">105222017</span>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="glass-card">
+            <h2 class="section-title">Skills Gallery & Chart</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <img src="images/c++.png" class="skill-img" alt="C++">
+                    <div class="skill-name">C++</div>
+                </div>
+                <div class="skill-item">
+                    <img src="images/python.png" class="skill-img" alt="Python">
+                    <div class="skill-name">Python</div>
+                </div>
+                <div class="skill-item">
+                    <img src="images/html.png" class="skill-img" alt="HTML">
+                    <div class="skill-name">HTML</div>
+                </div>
+                <div class="skill-item">
+                    <img src="images/css.png" class="skill-img" alt="CSS">
+                    <div class="skill-name">CSS</div>
+                </div>
+                <div class="skill-item">
+                    <img src="images/js.png" class="skill-img" alt="JavaScript">
+                    <div class="skill-name">JavaScript</div>
+                </div>
+                <div class="skill-item">
+                    <img src="images/json.png" class="skill-img" alt="JSON">
+                    <div class="skill-name">JSON</div>
+                </div>
+            </div>
+            <div class="chart-container">
+                <div class="chart-wrapper">
+                    <svg class="w-full h-auto" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: auto;">
+                        <polygon class="chart-base" points="150,30 254,90 254,210 150,270 46,210 46,90" />
+                        <polygon class="chart-base" points="150,70 219.3,110 219.3,190 150,230 80.7,190 80.7,110" />
+                        <polygon class="chart-base" points="150,110 184.6,130 184.6,170 150,190 115.4,170 115.4,130" />
+                        <line class="chart-base" x1="150" y1="150" x2="150" y2="30" />
+                        <line class="chart-base" x1="150" y1="150" x2="254" y2="90" />
+                        <line class="chart-base" x1="150" y1="150" x2="254" y2="210" />
+                        <line class="chart-base" x1="150" y1="150" x2="150" y2="270" />
+                        <line class="chart-base" x1="150" y1="150" x2="46" y2="210" />
+                        <line class="chart-base" x1="150" y1="150" x2="46" y2="90" />
+                        <polygon class="chart-overlay" points="150,110 254,90 254,210 150,230 115.4,170 115.4,130" />
+                        <image href="images/c++.png" x="135" y="0" height="30" width="30" />
+                        <image href="images/python.png" x="270" y="80" height="30" width="30" />
+                        <image href="images/html.png" x="270" y="200" height="30" width="30" />
+                        <image href="images/css.png" x="135" y="270" height="30" width="30" />
+                        <image href="images/js.png" x="0" y="200" height="30" width="30" />
+                        <image href="images/json.png" x="0" y="80" height="30" width="30" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+        
+        <div class="glass-card">
+            <div class="contact-wrapper">
+                <h2 class="section-title">Contact Me</h2>
+                <div id="successMessage" class="success-message"></div>
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="inputName" class="form-label">Name</label>
+                        <input type="text" id="inputName" class="form-input">
+                        <small id="errorName" class="error-text"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="inputEmail" class="form-label">Email</label>
+                        <input type="email" id="inputEmail" class="form-input">
+                        <small id="errorEmail" class="error-text"></small>
+                    </div>
+                    <div class="form-group last">
+                        <label for="inputMessage" class="form-label">Message</label>
+                        <textarea id="inputMessage" rows="5" class="form-input"></textarea>
+                        <small id="errorMessage" class="error-text"></small>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                    <div class="social-links">
+                        <img src="images/wa.png" alt="WhatsApp" class="social-icon">
+                        <img src="images/linkedin.png" alt="LinkedIn" class="social-icon">
+                        <img src="images/github.png" alt="GitHub" class="social-icon">
+                        <img src="images/email.png" alt="Email" class="social-icon">
+                        <img src="images/instagram.png" alt="Instagram" class="social-icon">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
